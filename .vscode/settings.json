@@ -1,0 +1,8 @@
+{
+    "java.project.sourcePaths": ["src"],
+    "java.project.outputPath": "bin",
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\aguil\\OneDrive\\Escritorio\\Semestres\\Octavo Semestre\\Inteligencia Artificial\\JADE-bin\\JADE-bin-4.6.0\\jade\\lib\\jade.jar"
+    ]
+}
